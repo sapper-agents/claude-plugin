@@ -7,7 +7,7 @@ Check a contract with Sapper's MCP tools. The request was: $ARGUMENTS
 
 Take the contract address (0x and 40 hex characters) from the request. If the user named a chain, pass its chain ID as `chainId`; otherwise leave it out and the tools use Sapper's home chain, which they name in their answer.
 
-If no `sapper_` tools are available, do not search for them. Tell the user that Sapper's MCP server is not open yet and opens with Sapper's Elysium release. Explain that Claude Code's "MCP endpoint not found" message for the `sapper` server means the same thing, and that the plugin is installed correctly. Then stop: do not guess at the contract's status and do not walk through buying a scan.
+If no `sapper_` tools are available, do not search for them. Tell the user that Sapper's MCP server is unreachable right now and that https://sapperagents.com/status shows its state. Explain that a "failed to connect" or "MCP endpoint not found" message from Claude Code for the `sapper` server means the same thing, and that the plugin is installed correctly. Then stop: do not guess at the contract's status and do not walk through buying a scan.
 
 1. Call `sapper_status` with the address. Report the result in two or three plain sentences: whether Sapper watches it, the bounty pot (available, locked, paid) and bounty table, confirmed and settled findings, and the last scan. Do not speculate about bugs; Sapper's status never includes finding details.
 2. If the contract is not watched and the user wants it checked, call `sapper_quote` and tell them the price, the ways to pay and what a one-off scan includes. A scan runs only for a contract whose owner, admin or default admin signs for it.

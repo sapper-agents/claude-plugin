@@ -2,7 +2,7 @@
 
 Ask Claude whether Sapper watches a contract, what its bounty pot holds and how many findings were confirmed, and buy a one-off scan of a contract you control.
 
-The plugin connects Claude Code to Sapper's hosted MCP server at `https://api.sapperagents.com/mcp` and adds the `check-contract` skill. The server is not open yet: it opens with Sapper's Elysium release. Until then the skill tells you so instead of guessing.
+The plugin connects Claude Code to Sapper's hosted MCP server at `https://api.sapperagents.com/mcp` and adds the `check-contract` skill. If the server is unreachable, the skill tells you so and points you to [Sapper's status page](https://sapperagents.com/status) instead of guessing.
 
 Install it inside Claude Code with
 

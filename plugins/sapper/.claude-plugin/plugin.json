@@ -2,7 +2,7 @@
   "name": "sapper",
   "displayName": "Sapper",
   "version": "0.2.3",
-  "description": "Check a contract with Sapper: watch status, bounty pot, confirmed findings and one-off scans. Opens with Sapper's Elysium release.",
+  "description": "Check a contract with Sapper: watch status, bounty pot, confirmed findings and one-off scans.",
   "author": {
     "name": "Sapper",
     "email": "hello@sapperagents.com",

@@ -2,7 +2,7 @@
 
 Ask Claude whether Sapper watches a contract, what its bounty pot holds and how many findings were confirmed, and buy a one-off scan of a contract you control.
 
-**Availability.** The plugin talks to Sapper's hosted MCP server, which is not open yet: it opens with Sapper's Elysium release. Until then the plugin installs, `claude mcp list` reports that it failed to connect to `sapper` because the MCP endpoint was not found, and the skill tells you the server is not open. Nothing needs fixing on your side. The `@sapper-agents/mcp` command the skill uses for paying goes on npm when the server opens. Do not install a package by that name before then.
+**Connection.** The plugin talks to Sapper's hosted MCP server at `https://api.sapperagents.com/mcp`. If `claude mcp list` reports that it failed to connect to `sapper`, the server is unreachable right now: [sapperagents.com/status](https://sapperagents.com/status) shows its state, and nothing needs fixing on your side.
 
 ## Install
 
