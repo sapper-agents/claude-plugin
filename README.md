@@ -26,9 +26,16 @@ Then ask in plain words, or run `/sapper:check-contract 0x...`.
 
 The plugin connects Claude Code to Sapper's hosted MCP server at `https://api.sapperagents.com/mcp` and adds one skill, `check-contract`.
 
+The server registers six tools:
+
 - `sapper_status` reports whether Sapper watches a contract, its bounty pot and table, confirmed and settled findings, and the last scan. It never includes finding details.
-- `sapper_quote` gives the price of a one-off scan and the ways to pay. Status and quotes are free.
-- `sapper_scan` and `sapper_scan_status` buy and follow a one-off scan. A scan runs only for a contract whose owner or admin signs for it, and its report is sealed to the buyer's key. Claude never handles the key: you pay and open the report on your own machine.
+- `sapper_quote` gives the price of a one-off scan and the ways to pay.
+- `sapper_scan_challenge` returns the single-use message the contract's owner or admin signs before a scan.
+- `sapper_scan` buys a one-off scan. A scan runs only for a contract whose owner or admin signs for it, and its report is sealed to the buyer's key.
+- `sapper_scan_status` follows a scan.
+- `sapper_report` returns the finished report, still sealed to the buyer's key.
+
+Only `sapper_scan` costs anything. Claude never handles the key: you pay and open the report on your own machine.
 
 To add the server without the plugin:
 
@@ -36,7 +43,7 @@ To add the server without the plugin:
 claude mcp add --transport http sapper https://api.sapperagents.com/mcp
 ```
 
-Sapper can miss bugs and does not replace an audit. Documentation: https://sapperagents.com/docs#ai-assistants
+Sapper can miss bugs and does not replace an audit. Documentation: https://sapperagents.com/docs
 
 ## Layout
 

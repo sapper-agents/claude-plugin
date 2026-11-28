@@ -5,6 +5,8 @@ argument-hint: <contract address>
 
 Check the contract $ARGUMENTS with Sapper's MCP tools.
 
+If the Sapper tools are not available, tell the user that Sapper's MCP server opens with its Elysium release, link https://sapperagents.com/status, and do not guess at the contract's status.
+
 1. Call `sapper_status` with the address. Report the result in two or three plain sentences: whether Sapper watches it, the bounty pot (available, locked, paid) and bounty table, confirmed and settled findings, and the last scan. Do not speculate about bugs; Sapper's status never includes finding details.
 2. If the contract is not watched and the user wants it checked, call `sapper_quote` and tell them the price, the ways to pay and what a one-off scan includes. A scan runs only for a contract whose owner, admin or default admin signs for it.
 3. To buy, the user runs this on their own machine with the controlling wallet's key in `SAPPER_KEY`:
