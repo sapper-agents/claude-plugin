@@ -1,0 +1,15 @@
+{
+  "name": "sapper",
+  "displayName": "Sapper",
+  "version": "0.2.0",
+  "description": "Check a contract with Sapper: watch status, bounty pot, confirmed findings and one-off scans.",
+  "author": {
+    "name": "Sapper",
+    "email": "hello@sapperagents.com",
+    "url": "https://sapperagents.com"
+  },
+  "homepage": "https://sapperagents.com/docs#ai-assistants",
+  "repository": "https://github.com/sapper-agents/claude-plugin",
+  "license": "MIT",
+  "keywords": ["smart-contracts", "security", "mcp", "x402", "elysium", "robinhood-chain"]
+}

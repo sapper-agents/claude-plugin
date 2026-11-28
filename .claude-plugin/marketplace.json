@@ -1,0 +1,18 @@
+{
+  "name": "sapper-agents",
+  "description": "Sapper for Claude Code: check a smart contract's watch status, bounty pot and findings, and buy one-off scans.",
+  "owner": {
+    "name": "Sapper",
+    "email": "hello@sapperagents.com",
+    "url": "https://sapperagents.com"
+  },
+  "plugins": [
+    {
+      "name": "sapper",
+      "source": "./plugins/sapper",
+      "description": "Check a contract with Sapper: watch status, bounty pot, confirmed findings and one-off scans.",
+      "category": "security",
+      "tags": ["smart-contracts", "security", "mcp", "x402"]
+    }
+  ]
+}
