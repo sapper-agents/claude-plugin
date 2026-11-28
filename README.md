@@ -2,7 +2,7 @@
 
 Ask Claude whether Sapper watches a contract, what its bounty pot holds and how many findings were confirmed, and buy a one-off scan of a contract you control.
 
-**Availability.** The plugin talks to Sapper's hosted MCP server, which opens with Sapper's Elysium release. Until then Claude Code can install the plugin, but its tools have no server to reach. The `@sapper-agents/mcp` command the skill mentions for paying is published to npm at the same time.
+**Availability.** The plugin talks to Sapper's hosted MCP server, which is not open yet: it opens with Sapper's Elysium release. Until then the plugin installs, `claude mcp list` reports that it failed to connect to `sapper` because the MCP endpoint was not found, and the skill tells you the server is not open. Nothing needs fixing on your side. The `@sapper-agents/mcp` command the skill mentions for paying is published to npm at the same time as the server opens; do not install a package by that name before then.
 
 ## Install
 
@@ -20,7 +20,7 @@ Or inside Claude Code:
 /plugin install sapper@sapper-agents
 ```
 
-Then ask in plain words, or run `/sapper:check-contract 0x...`.
+Then ask in plain words, or run `/sapper:check-contract 0x...`, optionally followed by a chain ID.
 
 ## What it does
 
@@ -53,6 +53,8 @@ Sapper can miss bugs and does not replace an audit. Documentation: https://sappe
 | `plugins/sapper/.claude-plugin/plugin.json` | The plugin's manifest. |
 | `plugins/sapper/.mcp.json` | The hosted MCP server. |
 | `plugins/sapper/skills/check-contract/SKILL.md` | The skill. |
+| `plugins/sapper/icon.png` | The plugin's icon. |
+| `plugins/sapper/README.md` | The plugin's own readme, shipped with the install. |
 
 Check both manifests with Claude Code before a change goes in:
 
